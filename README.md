@@ -15,9 +15,8 @@
 ![Google AdMob](https://img.shields.io/badge/Google%20AdMob-Adaptive%20%26%20Rewarded-0D9488?style=for-the-badge&logo=googleadmob&logoColor=white)
 ![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-1.0.0-1F2937?style=for-the-badge)
 
-</div>
-
 GOOGLE PLAY STORE LİNKİ : https://play.google.com/store/apps/details?id=com.routeai.route_ai_app&pcampaignid=web_share
+</div>
 
 ---
 
