@@ -17,6 +17,8 @@
 
 </div>
 
+GOOGLE PLAY STORE LİNKİ : https://play.google.com/store/apps/details?id=com.routeai.route_ai_app&pcampaignid=web_share
+
 ---
 
 ## Proje Hakkında
